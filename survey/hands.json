@@ -375,7 +375,7 @@
   "agibot_omnihand": {
    "name": "AgiBot OmniHand",
    "catalogue_id": "H026",
-   "catalogue_anchor": "agibot-omnihand",
+   "catalogue_anchor": "omnihand-2025",
    "model_exact": true,
    "mechanism": {
     "digits": 5,
@@ -1927,7 +1927,7 @@
   "omnihand_pro": {
    "name": "AgiBot OmniHand Pro",
    "catalogue_id": "H032",
-   "catalogue_anchor": "agibot-omnihand-pro",
+   "catalogue_anchor": "omnihand-pro-2025",
    "model_exact": true,
    "mechanism": {
     "digits": 5,
