@@ -1,0 +1,4825 @@
+{
+ "label": "simulation; one replayed run per grasp type (atlas.grasps.video); draft criteria",
+ "hands": {
+  "ability_hand": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": null,
+    "why": null
+   },
+   "11": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": false,
+    "why": "slipped"
+   }
+  },
+  "aero_hand_open": {
+   "1": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": null,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": null,
+    "why": null
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "agibot_omnihand": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "11": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "17": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "9": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "16": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "allegro_v4": {
+   "1": {
+    "holds": true,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": true,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": true,
+    "why": null
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "allegro_v5_sense": {
+   "1": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": true,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "barrett_hand": {
+   "1": {
+    "holds": true,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": true,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": null,
+    "why": null
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": null,
+    "why": null
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": null,
+    "why": null
+   },
+   "16": {
+    "holds": null,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "brainco_revo2": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": null,
+    "why": null
+   },
+   "11": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": true,
+    "why": null
+   },
+   "12": {
+    "holds": null,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": true,
+    "why": null
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": true,
+    "why": null
+   },
+   "P5": {
+    "holds": null,
+    "why": null
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "dclaw": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": null,
+    "why": null
+   },
+   "4": {
+    "holds": null,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": null,
+    "why": null
+   },
+   "11": {
+    "holds": null,
+    "why": null
+   },
+   "17": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "9": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": false,
+    "why": "slipped"
+   }
+  },
+  "dexhand021": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": null,
+    "why": null
+   },
+   "5": {
+    "holds": null,
+    "why": null
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": true,
+    "why": null
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": true,
+    "why": null
+   },
+   "P4": {
+    "holds": true,
+    "why": null
+   },
+   "P5": {
+    "holds": true,
+    "why": null
+   },
+   "16": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "dlr_hit_ii": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": null,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": null,
+    "why": null
+   },
+   "10": {
+    "holds": null,
+    "why": null
+   },
+   "11": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "17": {
+    "holds": null,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "faive_hand": {
+   "1": {
+    "holds": true,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": true,
+    "why": null
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": false,
+    "why": "slipped"
+   }
+  },
+  "krysalis": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": null,
+    "why": null
+   },
+   "4": {
+    "holds": null,
+    "why": null
+   },
+   "5": {
+    "holds": null,
+    "why": null
+   },
+   "10": {
+    "holds": null,
+    "why": null
+   },
+   "11": {
+    "holds": null,
+    "why": null
+   },
+   "17": {
+    "holds": null,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": true,
+    "why": null
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": null,
+    "why": null
+   },
+   "16": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "20": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "25": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "leap_v2_adv": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": true,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": true,
+    "why": null
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "linker_l20": {
+   "1": {
+    "holds": true,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": null,
+    "why": null
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "9": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "linker_l30": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "linker_l6": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "4": {
+    "holds": null,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": null,
+    "why": null
+   },
+   "11": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "17": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": null,
+    "why": null
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": null,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": null,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": null,
+    "why": null
+   },
+   "22": {
+    "holds": null,
+    "why": null
+   },
+   "24": {
+    "holds": null,
+    "why": null
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": null,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": null,
+    "why": null
+   },
+   "P4": {
+    "holds": null,
+    "why": null
+   },
+   "P5": {
+    "holds": null,
+    "why": null
+   },
+   "16": {
+    "holds": null,
+    "why": null
+   },
+   "20": {
+    "holds": null,
+    "why": null
+   },
+   "25": {
+    "holds": null,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "linker_o30": {
+   "1": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "linker_o6": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": null,
+    "why": null
+   },
+   "11": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": null,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "P4": {
+    "holds": null,
+    "why": null
+   },
+   "P5": {
+    "holds": null,
+    "why": null
+   },
+   "16": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "20": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "omnihand_pro": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "orca_hand": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "paxini_dexh13": {
+   "1": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": true,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": null,
+    "why": null
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "pisa_iit_softhand": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": true,
+    "why": null
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "rapid_hand": {
+   "1": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": null,
+    "why": null
+   },
+   "5": {
+    "holds": null,
+    "why": null
+   },
+   "10": {
+    "holds": null,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": null,
+    "why": null
+   },
+   "13": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": null,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": null,
+    "why": null
+   },
+   "16": {
+    "holds": null,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "rh56": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": null,
+    "why": null
+   },
+   "11": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": null,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": true,
+    "why": null
+   },
+   "P4": {
+    "holds": null,
+    "why": null
+   },
+   "P5": {
+    "holds": null,
+    "why": null
+   },
+   "16": {
+    "holds": null,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": false,
+    "why": "slipped"
+   }
+  },
+  "robotiq_3f": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": null,
+    "why": null
+   },
+   "4": {
+    "holds": null,
+    "why": null
+   },
+   "5": {
+    "holds": null,
+    "why": null
+   },
+   "10": {
+    "holds": null,
+    "why": null
+   },
+   "11": {
+    "holds": null,
+    "why": null
+   },
+   "17": {
+    "holds": null,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": null,
+    "why": null
+   },
+   "12": {
+    "holds": null,
+    "why": null
+   },
+   "13": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "14": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "18": {
+    "holds": null,
+    "why": null
+   },
+   "22": {
+    "holds": null,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "27": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "28": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "31": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "33": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P3": {
+    "holds": null,
+    "why": null
+   },
+   "16": {
+    "holds": null,
+    "why": null
+   },
+   "20": {
+    "holds": null,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "robotis_hx5": {
+   "1": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "ruka": {
+   "1": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": true,
+    "why": null
+   },
+   "P4": {
+    "holds": true,
+    "why": null
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": false,
+    "why": "slipped"
+   }
+  },
+  "ruka_v2": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "schunk_sdh": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "4": {
+    "holds": null,
+    "why": null
+   },
+   "5": {
+    "holds": null,
+    "why": null
+   },
+   "10": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "11": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "17": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": true,
+    "why": null
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": null,
+    "why": null
+   },
+   "22": {
+    "holds": null,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": null,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": null,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "schunk_svh": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": null,
+    "why": null
+   },
+   "4": {
+    "holds": null,
+    "why": null
+   },
+   "5": {
+    "holds": null,
+    "why": null
+   },
+   "10": {
+    "holds": null,
+    "why": null
+   },
+   "11": {
+    "holds": null,
+    "why": null
+   },
+   "17": {
+    "holds": null,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": null,
+    "why": null
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": null,
+    "why": null
+   },
+   "22": {
+    "holds": null,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": null,
+    "why": null
+   },
+   "16": {
+    "holds": null,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "seed_rh8d": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "5": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "10": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "11": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": true,
+    "why": null
+   },
+   "12": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": true,
+    "why": null
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": null,
+    "why": null
+   },
+   "P5": {
+    "holds": null,
+    "why": null
+   },
+   "16": {
+    "holds": null,
+    "why": null
+   },
+   "20": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "shadow_dexee": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": null,
+    "why": null
+   },
+   "4": {
+    "holds": null,
+    "why": null
+   },
+   "5": {
+    "holds": null,
+    "why": null
+   },
+   "10": {
+    "holds": null,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": null,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": null,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "shadow_hand": {
+   "1": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "sharpa_wave": {
+   "1": {
+    "holds": true,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": true,
+    "why": null
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "tesollo_dg5f": {
+   "1": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": true,
+    "why": null
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": true,
+    "why": null
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "unitree_dex3_1": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "20": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": null,
+    "why": null
+   }
+  },
+  "unitree_dex5_1": {
+   "1": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "unitree_dex5_s": {
+   "1": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "wuji_hand": {
+   "1": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "10": {
+    "holds": true,
+    "why": null
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "16": {
+    "holds": true,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  },
+  "xhand1": {
+   "1": {
+    "holds": null,
+    "why": null
+   },
+   "2": {
+    "holds": true,
+    "why": null
+   },
+   "4": {
+    "holds": true,
+    "why": null
+   },
+   "5": {
+    "holds": true,
+    "why": null
+   },
+   "10": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "11": {
+    "holds": true,
+    "why": null
+   },
+   "17": {
+    "holds": true,
+    "why": null
+   },
+   "30": {
+    "holds": null,
+    "why": null
+   },
+   "6": {
+    "holds": true,
+    "why": null
+   },
+   "7": {
+    "holds": true,
+    "why": null
+   },
+   "8": {
+    "holds": true,
+    "why": null
+   },
+   "9": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "12": {
+    "holds": true,
+    "why": null
+   },
+   "13": {
+    "holds": true,
+    "why": null
+   },
+   "14": {
+    "holds": true,
+    "why": null
+   },
+   "18": {
+    "holds": true,
+    "why": null
+   },
+   "22": {
+    "holds": true,
+    "why": null
+   },
+   "24": {
+    "holds": false,
+    "why": "let go while closing"
+   },
+   "26": {
+    "holds": true,
+    "why": null
+   },
+   "27": {
+    "holds": true,
+    "why": null
+   },
+   "28": {
+    "holds": true,
+    "why": null
+   },
+   "31": {
+    "holds": true,
+    "why": null
+   },
+   "33": {
+    "holds": true,
+    "why": null
+   },
+   "P3": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P4": {
+    "holds": false,
+    "why": "slipped"
+   },
+   "P5": {
+    "holds": true,
+    "why": null
+   },
+   "16": {
+    "holds": null,
+    "why": null
+   },
+   "20": {
+    "holds": true,
+    "why": null
+   },
+   "25": {
+    "holds": true,
+    "why": null
+   },
+   "23": {
+    "holds": true,
+    "why": null
+   }
+  }
+ }
+}

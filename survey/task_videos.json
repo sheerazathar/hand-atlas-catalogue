@@ -1,0 +1,3547 @@
+{
+ "label": "simulation (MuJoCo); each clip replays the logged run of its result file (atlas.survey.task_videos)",
+ "sets": [
+  {
+   "key": "carry",
+   "title": "Sets 1 and 2: carry, and use a tool",
+   "tasks": [
+    {
+     "key": "carry_rod",
+     "name": "Carry: rod"
+    },
+    {
+     "key": "carry_ball",
+     "name": "Carry: ball in the palm"
+    },
+    {
+     "key": "carry_tips",
+     "name": "Carry: ball in the fingertips"
+    },
+    {
+     "key": "carry_box",
+     "name": "Carry: box"
+    },
+    {
+     "key": "carry_small",
+     "name": "Carry: coin"
+    },
+    {
+     "key": "hammer",
+     "name": "Tool: hammer"
+    },
+    {
+     "key": "screwdriver",
+     "name": "Tool: screwdriver"
+    },
+    {
+     "key": "small_screw",
+     "name": "Tool: small screwdriver"
+    },
+    {
+     "key": "pen",
+     "name": "Tool: pen"
+    },
+    {
+     "key": "key",
+     "name": "Tool: key"
+    },
+    {
+     "key": "lid",
+     "name": "Tool: lid"
+    }
+   ]
+  },
+  {
+   "key": "inhand",
+   "title": "Set 3: in the hand",
+   "tasks": [
+    {
+     "key": "ball",
+     "name": "Ball: palm to pinch and back"
+    },
+    {
+     "key": "turn",
+     "name": "Ball turned in place"
+    },
+    {
+     "key": "rodtip",
+     "name": "Screwdriver after a change of grasp"
+    },
+    {
+     "key": "disctip",
+     "name": "Lid after a change of grasp"
+    }
+   ]
+  },
+  {
+   "key": "pickup",
+   "title": "Set 4: picking up from a table",
+   "tasks": [
+    {
+     "key": "pick_card",
+     "name": "Pick up: card"
+    },
+    {
+     "key": "pick_coin",
+     "name": "Pick up: coin"
+    }
+   ]
+  },
+  {
+   "key": "coin",
+   "title": "Lifting a coin straight off a table",
+   "tasks": [
+    {
+     "key": "coin_lift",
+     "name": "Coin lifted off a table"
+    }
+   ]
+  },
+  {
+   "key": "screw",
+   "title": "Set 5: machine screws",
+   "tasks": [
+    {
+     "key": "screw",
+     "name": "Machine screw: pick, turn, insert"
+    }
+   ]
+  }
+ ],
+ "hands": {
+  "ability_hand": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 8.95 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 2.55 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 12.5 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 6.28 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 6.55 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.441 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0268 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.01 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.217 N m",
+    "replay": null
+   },
+   "lid": {
+    "why": "no grasp found that closes on the object"
+   },
+   "ball": {
+    "ok": false,
+    "what": "stopped at 13 (way out): contacts ['1', '2', '3', '4', '5', 'P'] (0 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "why": "no turn that the fingers can follow"
+   },
+   "rodtip": {
+    "ok": false,
+    "what": "state 6 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "disctip": {
+    "why": "no path through the change of grasp"
+   },
+   "pick_card": {
+    "why": "no approach found"
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "ok": false,
+    "what": "M10 screw not inserted: hand hits the plate (0 of 13 trials)",
+    "replay": null
+   }
+  },
+  "aero_hand_open": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 29.5 N",
+    "replay": "this replay reached 27.3 N"
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 16.9 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 11.9 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 12.9 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 13.1 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.455 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0695 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 3.81 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.12 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.13 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": false,
+    "what": "stopped at 11 (way out): dropped (0 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "why": "no turn that the fingers can follow"
+   },
+   "rodtip": {
+    "ok": false,
+    "what": "state 6 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "disctip": {
+    "ok": false,
+    "what": "state 12 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "pick_card": {
+    "why": "no approach found"
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "60 mm coin lifted (1 of 13 trials)",
+    "replay": "this replay ends: dropped"
+   },
+   "screw": {
+    "ok": false,
+    "what": "M10 screw not inserted: still on the table (0 of 13 trials)",
+    "replay": null
+   }
+  },
+  "agibot_omnihand": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 5.61 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 3.61 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 13.9 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 4.41 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 6.01 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.455 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0295 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 3.14 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.227 N m",
+    "replay": "this replay reached 0.17 N m"
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.201 N m",
+    "replay": "this replay reached 0.188 N m"
+   },
+   "ball": {
+    "ok": false,
+    "what": "stopped at 11 (way out): contacts ['1', '3', '4', '5', 'P'] (0 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "why": "no turn that the fingers can follow"
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0308 N m after the change of grasp (median of 26 trials 0.0308; placed 0.0321)",
+    "replay": null
+   },
+   "disctip": {
+    "why": "no path through the change of grasp"
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": false,
+    "what": "80 mm coin not lifted: still on the table (0 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M8 screw inserted (3 of 13 trials)",
+    "replay": null
+   }
+  },
+  "allegro_v4": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 16.7 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 11.1 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 12.4 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 12.3 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 6.81 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 10.5 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.481 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0228 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 8.01 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.0703 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.961 N m",
+    "replay": null
+   },
+   "ball": {
+    "why": "not run for this hand"
+   },
+   "turn": {
+    "why": "not run for this hand"
+   },
+   "rodtip": {
+    "why": "not run for this hand"
+   },
+   "disctip": {
+    "why": "not run for this hand"
+   },
+   "pick_card": {
+    "why": "no approach found"
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "why": "no pinch on the screw at any size"
+   }
+  },
+  "allegro_v5_sense": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 27.7 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 15.7 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 12.3 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 9.08 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 10.3 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 19.5 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.761 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0428 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 2.27 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.147 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1 N m",
+    "replay": null
+   },
+   "ball": {
+    "why": "not run for this hand"
+   },
+   "turn": {
+    "why": "not run for this hand"
+   },
+   "rodtip": {
+    "why": "not run for this hand"
+   },
+   "disctip": {
+    "why": "not run for this hand"
+   },
+   "pick_card": {
+    "why": "no approach found"
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "why": "no pinch on the screw at any size"
+   }
+  },
+  "barrett_hand": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 14.7 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 27.9 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 9.61 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 13.1 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 7.61 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.401 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0681 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 2.14 N",
+    "replay": null
+   },
+   "key": {
+    "why": "no grasp found that closes on the object"
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.35 N m",
+    "replay": null
+   },
+   "ball": {
+    "why": "not run for this hand"
+   },
+   "turn": {
+    "why": "not run for this hand"
+   },
+   "rodtip": {
+    "why": "not run for this hand"
+   },
+   "disctip": {
+    "why": "not run for this hand"
+   },
+   "pick_card": {
+    "why": "no pinch to start from"
+   },
+   "pick_coin": {
+    "why": "no pinch to start from"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "why": "no pinch on the screw at any size"
+   }
+  },
+  "brainco_revo2": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 15.2 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 2.01 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 19.2 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 7.08 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 6.68 N",
+    "replay": "this replay reached 13.6 N"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 11.3 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.428 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0641 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.81 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.047 N m",
+    "replay": null
+   },
+   "lid": {
+    "why": "no grasp found that closes on the object"
+   },
+   "ball": {
+    "ok": false,
+    "what": "stopped at 11 (way out): dropped (0 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "why": "no turn that the fingers can follow"
+   },
+   "rodtip": {
+    "ok": false,
+    "what": "state 6 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "disctip": {
+    "why": "no path through the change of grasp"
+   },
+   "pick_card": {
+    "why": "no approach found"
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "ok": true,
+    "what": "M4 screw inserted (1 of 13 trials)",
+    "replay": null
+   }
+  },
+  "dclaw": {
+   "carry_rod": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_ball": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 7.48 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 7.35 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "why": "no grasp found that closes on the object"
+   },
+   "screwdriver": {
+    "why": "no grasp found that closes on the object"
+   },
+   "small_screw": {
+    "why": "no grasp found that closes on the object"
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.47 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.14 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.161 N m",
+    "replay": null
+   },
+   "ball": {
+    "why": "not run for this hand"
+   },
+   "turn": {
+    "why": "not run for this hand"
+   },
+   "rodtip": {
+    "why": "not run for this hand"
+   },
+   "disctip": {
+    "why": "not run for this hand"
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": false,
+    "what": "80 mm coin not lifted: still on the table (0 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": false,
+    "what": "M10 screw not inserted: still on the table (0 of 13 trials)",
+    "replay": null
+   }
+  },
+  "dexhand021": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 15.7 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 40 N (the cap of the test)",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 16.4 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 13.1 N",
+    "replay": "this replay reached 11.9 N"
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 11.6 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 6.81 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.348 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0455 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 2.61 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.027 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.28 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": true,
+    "what": "round trip, every check passed (22 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "ok": false,
+    "what": "turned 16° of 180°: regrasp: digit 5 did not land (0 of 26 trials reach 180°)",
+    "replay": null
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0375 N m after the change of grasp (median of 26 trials 0.0375; placed 0.0215)",
+    "replay": "this replay reached 0.0415 N m"
+   },
+   "disctip": {
+    "ok": false,
+    "what": "state 12 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "ok": false,
+    "what": "did not lift the coin: tipped off the edge (0 of 13 trials)",
+    "replay": null
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "40 mm coin lifted (13 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M10 screw inserted (13 of 13 trials)",
+    "replay": null
+   }
+  },
+  "dlr_hit_ii": {
+   "carry_rod": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 2.55 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 14.7 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 12.8 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "the logged grasp does not settle when replayed"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 6.15 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.415 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0615 N m",
+    "replay": "this replay reached 0.0295 N m"
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 2.74 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.2 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.641 N m",
+    "replay": "this replay reached 0.295 N m"
+   },
+   "ball": {
+    "why": "no ball sequence found"
+   },
+   "turn": {
+    "why": "no ball sequence to start from"
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0295 N m after the change of grasp (median of 26 trials 0.0282; placed 0.0321)",
+    "replay": "this replay reached 0.0335 N m"
+   },
+   "disctip": {
+    "why": "no path through the change of grasp"
+   },
+   "pick_card": {
+    "why": "no approach found"
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": false,
+    "what": "60 mm coin not lifted: still on the table (0 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": false,
+    "what": "M10 screw not inserted: still on the table (0 of 13 trials)",
+    "replay": null
+   }
+  },
+  "faive_hand": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 21.1 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 20.8 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 21.7 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 17.6 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 5.61 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 29.6 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.815 N m",
+    "replay": "this replay reached 0.761 N m"
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0548 N m",
+    "replay": "this replay reached 0.0601 N m"
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.74 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.0837 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.455 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": false,
+    "what": "stopped at 13 (way out): contacts ['1', '2', '3', '4', '5', 'P'] (0 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "why": "no turn that the fingers can follow"
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0121 N m after the change of grasp (median of 26 trials 0.0075; placed 0.0161)",
+    "replay": "this replay reached 0.0215 N m"
+   },
+   "disctip": {
+    "ok": false,
+    "what": "state 12 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "pick_card": {
+    "why": "no approach found"
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "why": "no pinch on the screw at any size"
+   }
+  },
+  "krysalis": {
+   "carry_rod": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_ball": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 19.5 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 9.21 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "why": "no grasp found that closes on the object"
+   },
+   "screwdriver": {
+    "why": "no grasp found that closes on the object"
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0215 N m",
+    "replay": null
+   },
+   "pen": {
+    "why": "no grasp found that closes on the object"
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.0737 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.775 N m",
+    "replay": "this replay reached 1.23 N m"
+   },
+   "ball": {
+    "why": "no ball sequence found"
+   },
+   "turn": {
+    "why": "no ball sequence to start from"
+   },
+   "rodtip": {
+    "why": "no path through the change of grasp"
+   },
+   "disctip": {
+    "why": "no path through the change of grasp"
+   },
+   "pick_card": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "pick_coin": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "coin_lift": {
+    "ok": false,
+    "what": "30 mm coin not lifted: still on the table (0 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": false,
+    "what": "M10 screw not inserted: hand hits the plate (0 of 13 trials)",
+    "replay": null
+   }
+  },
+  "leap_v2_adv": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 39.5 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 16.3 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 16.7 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 18.3 N",
+    "replay": "this replay reached 17.2 N"
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 11.3 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 27.6 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.761 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0708 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 5.54 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.29 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.815 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": false,
+    "what": "stopped at 13 (way back): contacts ['1', '2', '3', '4'] (0 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "ok": false,
+    "what": "turned 36° of 180°: regrasp: digit 5 did not land (0 of 26 trials reach 180°)",
+    "replay": null
+   },
+   "rodtip": {
+    "ok": false,
+    "what": "state 6 not reached with every check passed, or the grip did not settle (2 of 26 trials reach it)",
+    "replay": null
+   },
+   "disctip": {
+    "ok": false,
+    "what": "state 12 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "pick_card": {
+    "why": "no approach found"
+   },
+   "pick_coin": {
+    "ok": true,
+    "what": "lifted the coin (2 of 13 trials)",
+    "replay": null
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "35 mm coin lifted (13 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M10 screw inserted (11 of 13 trials)",
+    "replay": "this replay ends: hand hits the plate"
+   }
+  },
+  "linker_l20": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 12.7 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 4.41 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 11.9 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 10.1 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 8.68 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.415 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0241 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 0.873 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.117 N m",
+    "replay": "this replay reached 0.107 N m"
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.12 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": false,
+    "what": "stopped at 26 (way out): contacts ['1', '2', '3', '4', 'P'] (0 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "ok": false,
+    "what": "turned 25° of 180°: turn: contacts ['1', '2', '3', '4', '5', 'P'] (0 of 26 trials reach 180°)",
+    "replay": "this replay ends: fails"
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0175 N m after the change of grasp (median of 26 trials 0.0181; placed 0.0201)",
+    "replay": null
+   },
+   "disctip": {
+    "ok": true,
+    "what": "held 0.0147 N m after the change of grasp (median of 26 trials 0.0147; placed 0.668)",
+    "replay": "this replay reached 0.0413 N m"
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": false,
+    "what": "35 mm coin not lifted: still on the table (0 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M5 screw inserted (10 of 13 trials)",
+    "replay": null
+   }
+  },
+  "linker_l30": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 9.75 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 26.5 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 15.5 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 12.7 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 8.41 N",
+    "replay": "this replay reached 9.08 N"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 11.9 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.588 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0401 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.27 N",
+    "replay": null
+   },
+   "key": {
+    "why": "no grasp found that closes on the object"
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.881 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": true,
+    "what": "round trip, every check passed (22 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "ok": false,
+    "what": "turned 128° of 180°: regrasp: dropped while moving digit 4 (0 of 26 trials reach 180°)",
+    "replay": null
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0335 N m after the change of grasp (median of 26 trials 0.0335; placed 0.0375)",
+    "replay": null
+   },
+   "disctip": {
+    "ok": true,
+    "what": "held 0.028 N m after the change of grasp (median of 26 trials 0.028; placed 0.548)",
+    "replay": "this replay reached 0.0147 N m"
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "ok": true,
+    "what": "lifted the coin (4 of 13 trials)",
+    "replay": null
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "20 mm coin lifted (13 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M4 screw inserted (8 of 13 trials)",
+    "replay": "this replay ends: hand hits the plate"
+   }
+  },
+  "linker_l6": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 6.68 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 3.75 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 10.1 N",
+    "replay": null
+   },
+   "carry_box": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 0.28 N",
+    "replay": "this replay reached 1.75 N"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 4.55 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.161 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "why": "no grasp found that closes on the object"
+   },
+   "pen": {
+    "why": "no grasp found that closes on the object"
+   },
+   "key": {
+    "why": "no grasp found that closes on the object"
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.188 N m",
+    "replay": "this replay reached 0.201 N m"
+   },
+   "ball": {
+    "why": "no ball sequence found"
+   },
+   "turn": {
+    "why": "no ball sequence to start from"
+   },
+   "rodtip": {
+    "why": "no path through the change of grasp"
+   },
+   "disctip": {
+    "why": "no path through the change of grasp"
+   },
+   "pick_card": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "pick_coin": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "why": "no pinch on the screw at any size"
+   }
+  },
+  "linker_o30": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 26 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 15.9 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 13.1 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 6.55 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 21.7 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.748 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0295 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.61 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.0803 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.308 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": true,
+    "what": "round trip, every check passed (17 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "ok": false,
+    "what": "turned 29° of 180°: regrasp: contacts ['1', '2', '3', '4', 'P'] (0 of 26 trials reach 180°)",
+    "replay": null
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0268 N m after the change of grasp (median of 26 trials 0.0268; placed 0.0255)",
+    "replay": null
+   },
+   "disctip": {
+    "ok": false,
+    "what": "state 12 not reached with every check passed, or the grip did not settle (15 of 26 trials reach it)",
+    "replay": "this replay reached 0.0147"
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (12 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "20 mm coin lifted (13 of 13 trials)",
+    "replay": "this replay ends: still on the table"
+   },
+   "screw": {
+    "ok": true,
+    "what": "M6 screw inserted (11 of 13 trials)",
+    "replay": null
+   }
+  },
+  "linker_o6": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 7.61 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 2.95 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 14.8 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 6.95 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 2.15 N",
+    "replay": "this replay reached 2.28 N"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 2.41 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.348 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0521 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.27 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.0203 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.748 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": false,
+    "what": "stopped at 13 (way out): contacts ['1', '2', '3', '4', '5', 'P'] (0 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "why": "no turn that the fingers can follow"
+   },
+   "rodtip": {
+    "why": "no path through the change of grasp"
+   },
+   "disctip": {
+    "ok": false,
+    "what": "state 12 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "pick_card": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "pick_coin": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "ok": false,
+    "what": "M5 screw not inserted: still on the table (0 of 13 trials)",
+    "replay": null
+   }
+  },
+  "omnihand_pro": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 12.3 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 10.1 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 13.5 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 9.61 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 10.9 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.588 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0481 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.27 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.087 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.35 N m",
+    "replay": null
+   },
+   "ball": {
+    "why": "no ball sequence found"
+   },
+   "turn": {
+    "why": "no ball sequence to start from"
+   },
+   "rodtip": {
+    "ok": false,
+    "what": "state 6 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "disctip": {
+    "ok": false,
+    "what": "state 12 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "pick_card": {
+    "why": "no approach found"
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "ok": true,
+    "what": "M5 screw inserted (1 of 13 trials)",
+    "replay": "this replay ends: hand hits the plate"
+   }
+  },
+  "orca_hand": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 36.8 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 12.7 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 16.3 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 12.8 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 6.15 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 14.9 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.748 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0455 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 6.67 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.517 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.21 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": true,
+    "what": "round trip, every check passed (26 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "ok": true,
+    "what": "turned 180° (7 of 26 trials reach 180°)",
+    "replay": null
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0228 N m after the change of grasp (median of 26 trials 0.0228; placed 0.0215)",
+    "replay": "this replay reached 0.0241 N m"
+   },
+   "disctip": {
+    "ok": true,
+    "what": "held 0.335 N m after the change of grasp (median of 26 trials 0.335; placed 0.841)",
+    "replay": null
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": false,
+    "what": "80 mm coin not lifted: still on the table (0 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M6 screw inserted (12 of 13 trials)",
+    "replay": null
+   }
+  },
+  "paxini_dexh13": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 37.9 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 10 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 13.7 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 8.28 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 6.95 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 40 N (the cap of the test)",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.601 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0295 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.07 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.267 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.681 N m",
+    "replay": "this replay reached 0.535 N m"
+   },
+   "ball": {
+    "why": "not run for this hand"
+   },
+   "turn": {
+    "why": "not run for this hand"
+   },
+   "rodtip": {
+    "why": "not run for this hand"
+   },
+   "disctip": {
+    "why": "not run for this hand"
+   },
+   "pick_card": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "pick_coin": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "20 mm coin lifted (13 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M10 screw inserted (4 of 13 trials)",
+    "replay": null
+   }
+  },
+  "pisa_iit_softhand": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 16.8 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 10.3 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 19.5 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 10.3 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 3.61 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 23.6 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.881 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0375 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 4.47 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.437 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.59 N m",
+    "replay": null
+   },
+   "ball": {
+    "why": "not run for this hand"
+   },
+   "turn": {
+    "why": "not run for this hand"
+   },
+   "rodtip": {
+    "why": "not run for this hand"
+   },
+   "disctip": {
+    "why": "not run for this hand"
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": false,
+    "what": "60 mm coin not lifted: still on the table (0 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M6 screw inserted (9 of 13 trials)",
+    "replay": null
+   }
+  },
+  "rapid_hand": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 4.95 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 16.3 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 9.88 N",
+    "replay": null
+   },
+   "carry_box": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 1.75 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.135 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0281 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.07 N",
+    "replay": null
+   },
+   "key": {
+    "why": "no grasp found that closes on the object"
+   },
+   "lid": {
+    "why": "no grasp found that closes on the object"
+   },
+   "ball": {
+    "why": "no ball sequence found"
+   },
+   "turn": {
+    "why": "no ball sequence to start from"
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0175 N m after the change of grasp (median of 26 trials 0.0181; placed 0.0268)",
+    "replay": "this replay reached 0.0201 N m"
+   },
+   "disctip": {
+    "why": "no path through the change of grasp"
+   },
+   "pick_card": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "pick_coin": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "coin_lift": {
+    "ok": false,
+    "what": "80 mm coin not lifted: still on the table (0 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M8 screw inserted (10 of 13 trials)",
+    "replay": null
+   }
+  },
+  "rh56": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 4.41 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 10 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 13.1 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 8.01 N",
+    "replay": "this replay reached 6.55 N"
+   },
+   "carry_small": {
+    "why": "the logged grasp does not settle when replayed"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 8.41 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.481 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0388 N m",
+    "replay": "this replay reached 0.0348 N m"
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 4.07 N",
+    "replay": null
+   },
+   "key": {
+    "why": "no grasp found that closes on the object"
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.0813 N m",
+    "replay": null
+   },
+   "ball": {
+    "why": "no ball sequence found"
+   },
+   "turn": {
+    "why": "no ball sequence to start from"
+   },
+   "rodtip": {
+    "ok": false,
+    "what": "state 6 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "disctip": {
+    "why": "no path through the change of grasp"
+   },
+   "pick_card": {
+    "why": "no approach found"
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": false,
+    "what": "40 mm coin not lifted: still on the table (0 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M6 screw inserted (10 of 13 trials)",
+    "replay": null
+   }
+  },
+  "robotiq_3f": {
+   "carry_rod": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_ball": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 3.08 N",
+    "replay": null
+   },
+   "carry_box": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "why": "no grasp found that closes on the object"
+   },
+   "screwdriver": {
+    "why": "no grasp found that closes on the object"
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0268 N m",
+    "replay": null
+   },
+   "pen": {
+    "why": "no grasp found that closes on the object"
+   },
+   "key": {
+    "why": "no grasp found that closes on the object"
+   },
+   "lid": {
+    "why": "no grasp found that closes on the object"
+   },
+   "ball": {
+    "why": "not run for this hand"
+   },
+   "turn": {
+    "why": "not run for this hand"
+   },
+   "rodtip": {
+    "why": "not run for this hand"
+   },
+   "disctip": {
+    "why": "not run for this hand"
+   },
+   "pick_card": {
+    "why": "no pinch to start from"
+   },
+   "pick_coin": {
+    "why": "no pinch to start from"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "why": "no pinch on the screw at any size"
+   }
+  },
+  "robotis_hx5": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 20.1 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 17.1 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 23.1 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 10.3 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 6.68 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 12.5 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.761 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0175 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.01 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.0903 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.961 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": false,
+    "what": "stopped at 26 (way out): contacts ['1', '2', '3', '4', 'P'] (0 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "ok": false,
+    "what": "turned 52° of 180°: regrasp: dropped while moving digit 4 (0 of 26 trials reach 180°)",
+    "replay": null
+   },
+   "rodtip": {
+    "ok": false,
+    "what": "state 6 not reached with every check passed, or the grip did not settle (4 of 26 trials reach it)",
+    "replay": null
+   },
+   "disctip": {
+    "ok": false,
+    "what": "state 12 not reached with every check passed, or the grip did not settle (8 of 26 trials reach it)",
+    "replay": null
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "18 mm coin lifted (7 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M8 screw inserted (7 of 13 trials)",
+    "replay": null
+   }
+  },
+  "ruka": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 23.1 N",
+    "replay": "this replay reached 25.7 N"
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 12.5 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 12.8 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 12.8 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 7.35 N",
+    "replay": "this replay reached 8.68 N"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 9.35 N",
+    "replay": "this replay reached 8.68 N"
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.468 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0775 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 5.21 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.2 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.39 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": true,
+    "what": "round trip, every check passed (20 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "why": "no turn that the fingers can follow"
+   },
+   "rodtip": {
+    "ok": false,
+    "what": "state 6 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "disctip": {
+    "ok": true,
+    "what": "held 1.19 N m after the change of grasp (median of 26 trials 1.19; placed 1.25)",
+    "replay": null
+   },
+   "pick_card": {
+    "why": "no approach found"
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "20 mm coin lifted (13 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M10 screw inserted (2 of 13 trials)",
+    "replay": null
+   }
+  },
+  "ruka_v2": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 8.55 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 34.7 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 15.3 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 19.5 N",
+    "replay": "this replay reached 17.3 N"
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 1.08 N",
+    "replay": "this replay reached 0.813 N"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 15.6 N",
+    "replay": "this replay reached 16.4 N"
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.721 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0548 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 3.67 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.324 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.36 N m",
+    "replay": "this replay reached 1.45 N m"
+   },
+   "ball": {
+    "ok": false,
+    "what": "round trip, a check failed (0 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "why": "no turn that the fingers can follow"
+   },
+   "rodtip": {
+    "ok": false,
+    "what": "state 6 not reached with every check passed, or the grip did not settle (2 of 26 trials reach it)",
+    "replay": null
+   },
+   "disctip": {
+    "why": "no path through the change of grasp"
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "ok": false,
+    "what": "did not lift the coin: tipped off the edge (0 of 13 trials)",
+    "replay": null
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "23 mm coin lifted (2 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M6 screw inserted (1 of 13 trials)",
+    "replay": null
+   }
+  },
+  "schunk_sdh": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 6.15 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 7.08 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 16.7 N",
+    "replay": null
+   },
+   "carry_box": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 13.1 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 2.68 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.215 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0388 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 5.27 N",
+    "replay": null
+   },
+   "key": {
+    "why": "no grasp found that closes on the object"
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.19 N m",
+    "replay": null
+   },
+   "ball": {
+    "why": "not run for this hand"
+   },
+   "turn": {
+    "why": "not run for this hand"
+   },
+   "rodtip": {
+    "why": "not run for this hand"
+   },
+   "disctip": {
+    "why": "not run for this hand"
+   },
+   "pick_card": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "pick_coin": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "ok": false,
+    "what": "M8 screw not inserted: still on the table (0 of 13 trials)",
+    "replay": null
+   }
+  },
+  "schunk_svh": {
+   "carry_rod": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_ball": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 15.3 N",
+    "replay": null
+   },
+   "carry_box": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 5.75 N",
+    "replay": null
+   },
+   "hammer": {
+    "why": "no grasp found that closes on the object"
+   },
+   "screwdriver": {
+    "why": "no grasp found that closes on the object"
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0548 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 3.81 N",
+    "replay": null
+   },
+   "key": {
+    "why": "no grasp found that closes on the object"
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.0147 N m",
+    "replay": null
+   },
+   "ball": {
+    "why": "no ball sequence found"
+   },
+   "turn": {
+    "why": "no ball sequence to start from"
+   },
+   "rodtip": {
+    "why": "no path through the change of grasp"
+   },
+   "disctip": {
+    "ok": false,
+    "what": "state 12 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "pick_card": {
+    "why": "no approach found"
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "why": "no pinch on the screw at any size"
+   }
+  },
+  "seed_rh8d": {
+   "carry_rod": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_ball": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 13.5 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 7.61 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 15.2 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 1.75 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.0813 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0881 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.34 N",
+    "replay": null
+   },
+   "key": {
+    "why": "no grasp found that closes on the object"
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.028 N m",
+    "replay": null
+   },
+   "ball": {
+    "why": "no ball sequence found"
+   },
+   "turn": {
+    "why": "no ball sequence to start from"
+   },
+   "rodtip": {
+    "why": "no path through the change of grasp"
+   },
+   "disctip": {
+    "why": "no path through the change of grasp"
+   },
+   "pick_card": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "pick_coin": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "why": "no pinch on the screw at any size"
+   }
+  },
+  "shadow_dexee": {
+   "carry_rod": {
+    "why": "no grasp found that closes on the object"
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 10.8 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 15.5 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 23.6 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 0.147 N",
+    "replay": null
+   },
+   "hammer": {
+    "why": "no grasp found that closes on the object"
+   },
+   "screwdriver": {
+    "why": "no grasp found that closes on the object"
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0268 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 4.21 N",
+    "replay": null
+   },
+   "key": {
+    "why": "no grasp found that closes on the object"
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.36 N m",
+    "replay": null
+   },
+   "ball": {
+    "why": "not run for this hand"
+   },
+   "turn": {
+    "why": "not run for this hand"
+   },
+   "rodtip": {
+    "why": "not run for this hand"
+   },
+   "disctip": {
+    "why": "not run for this hand"
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "ok": false,
+    "what": "did not lift the coin: tipped off the edge (0 of 13 trials)",
+    "replay": null
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "30 mm coin lifted (13 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M8 screw inserted (9 of 13 trials)",
+    "replay": null
+   }
+  },
+  "shadow_hand": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 40 N (the cap of the test)",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 14 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 13.2 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 7.48 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "the logged grasp does not settle when replayed"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 24.5 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.681 N m",
+    "replay": "this replay reached 0.748 N m"
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0601 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 2.47 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.287 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.28 N m",
+    "replay": "this replay reached 1.05 N m"
+   },
+   "ball": {
+    "ok": true,
+    "what": "round trip, every check passed (19 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "ok": true,
+    "what": "turned 180° (4 of 26 trials reach 180°)",
+    "replay": null
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0121 N m after the change of grasp (median of 26 trials 0.0115; placed 0.0121)",
+    "replay": "this replay reached 0.0188 N m"
+   },
+   "disctip": {
+    "ok": false,
+    "what": "state 12 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "12 mm coin lifted (11 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M6 screw inserted (11 of 13 trials)",
+    "replay": null
+   }
+  },
+  "sharpa_wave": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 33.5 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 11.1 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 15.5 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 14.9 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 0.413 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 20.7 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 1.15 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0521 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 4.94 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.134 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.2 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": true,
+    "what": "round trip, every check passed (26 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "ok": true,
+    "what": "turned 180° (13 of 26 trials reach 180°)",
+    "replay": null
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0615 N m after the change of grasp (median of 26 trials 0.0615; placed 0.0628)",
+    "replay": null
+   },
+   "disctip": {
+    "why": "no path through the change of grasp"
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "ok": false,
+    "what": "did not lift the coin: tipped off the edge (0 of 13 trials)",
+    "replay": null
+   },
+   "coin_lift": {
+    "ok": false,
+    "what": "80 mm coin not lifted: still on the table (0 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M5 screw inserted (4 of 13 trials)",
+    "replay": null
+   }
+  },
+  "tesollo_dg5f": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 19.5 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 32.8 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 16.5 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 10.1 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 0.28 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 12.7 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.708 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0255 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 2.01 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.067 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.96 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": false,
+    "what": "stopped at 13 (way out): contacts ['1', '2', '3', '5'] (0 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "ok": false,
+    "what": "turned 0° of 180°: grasp: contacts ['1', '2', '3', '5'] (0 of 26 trials reach 180°)",
+    "replay": null
+   },
+   "rodtip": {
+    "ok": false,
+    "what": "state 6 not reached with every check passed, or the grip did not settle (14 of 26 trials reach it)",
+    "replay": null
+   },
+   "disctip": {
+    "ok": false,
+    "what": "state 12 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "replay": null
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "why": "no fingertip placement on the rim at any size"
+   },
+   "screw": {
+    "ok": true,
+    "what": "M10 screw inserted (4 of 13 trials)",
+    "replay": null
+   }
+  },
+  "unitree_dex3_1": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 27.3 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 14.1 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 15.3 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 10.3 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 10.8 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.788 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0535 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.81 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.0437 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.27 N m",
+    "replay": null
+   },
+   "ball": {
+    "why": "not run for this hand"
+   },
+   "turn": {
+    "why": "not run for this hand"
+   },
+   "rodtip": {
+    "why": "not run for this hand"
+   },
+   "disctip": {
+    "why": "not run for this hand"
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "ok": true,
+    "what": "lifted the coin (1 of 13 trials)",
+    "replay": null
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "12 mm coin lifted (13 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M5 screw inserted (12 of 13 trials)",
+    "replay": null
+   }
+  },
+  "unitree_dex5_1": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 17.5 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 15.1 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 15.9 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 16.1 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 25.5 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.561 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0295 N m",
+    "replay": "this replay reached 0.0028 N m"
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 4.74 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.12 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.48 N m",
+    "replay": "this replay reached 1.57 N m"
+   },
+   "ball": {
+    "ok": true,
+    "what": "round trip, every check passed (25 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "ok": true,
+    "what": "turned 180° (4 of 26 trials reach 180°)",
+    "replay": null
+   },
+   "rodtip": {
+    "ok": false,
+    "what": "state 6 not reached with every check passed, or the grip did not settle (8 of 26 trials reach it)",
+    "replay": null
+   },
+   "disctip": {
+    "ok": true,
+    "what": "held 0.935 N m after the change of grasp (median of 26 trials 0.948; placed 0.908)",
+    "replay": null
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "ok": false,
+    "what": "did not lift the coin: tipped off the edge (0 of 13 trials)",
+    "replay": null
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "50 mm coin lifted (8 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M6 screw inserted (13 of 13 trials)",
+    "replay": null
+   }
+  },
+  "unitree_dex5_s": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 40 N (the cap of the test)",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 13.7 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 14 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 6.55 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 5.21 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 20.3 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.921 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0481 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 1.21 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.354 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.01 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": true,
+    "what": "round trip, every check passed (20 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "ok": true,
+    "what": "turned 180° (7 of 26 trials reach 180°)",
+    "replay": null
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0241 N m after the change of grasp (median of 26 trials 0.0241; placed 0.0255)",
+    "replay": null
+   },
+   "disctip": {
+    "ok": true,
+    "what": "held 0.268 N m after the change of grasp (median of 26 trials 0.288; placed 0.735)",
+    "replay": "this replay reached 0.481 N m"
+   },
+   "pick_card": {
+    "ok": true,
+    "what": "lifted the card (13 of 13 trials)",
+    "replay": null
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "20 mm coin lifted (1 of 13 trials)",
+    "replay": "this replay ends: still on the table"
+   },
+   "screw": {
+    "ok": true,
+    "what": "M6 screw inserted (6 of 13 trials)",
+    "replay": null
+   }
+  },
+  "wuji_hand": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 21.3 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 15.1 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 12.5 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 15.6 N",
+    "replay": null
+   },
+   "carry_small": {
+    "why": "no grasp found that closes on the object"
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 14 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.495 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0615 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 2.41 N",
+    "replay": null
+   },
+   "key": {
+    "ok": true,
+    "what": "held 0.647 N m",
+    "replay": null
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 1.07 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": false,
+    "what": "stopped at 13 (way out): dropped (0 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "ok": false,
+    "what": "turned 127° of 180°: regrasp: dropped while moving digit 5 (0 of 26 trials reach 180°)",
+    "replay": null
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0028 N m after the change of grasp (median of 26 trials 0.0048; placed 0.0255)",
+    "replay": "this replay ends differently from the logged run"
+   },
+   "disctip": {
+    "why": "no path through the change of grasp"
+   },
+   "pick_card": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "pick_coin": {
+    "why": "the saved pinch does not touch the object"
+   },
+   "coin_lift": {
+    "ok": true,
+    "what": "35 mm coin lifted (13 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M6 screw inserted (13 of 13 trials)",
+    "replay": null
+   }
+  },
+  "xhand1": {
+   "carry_rod": {
+    "ok": true,
+    "what": "held 11.7 N",
+    "replay": null
+   },
+   "carry_ball": {
+    "ok": true,
+    "what": "held 18.1 N",
+    "replay": null
+   },
+   "carry_tips": {
+    "ok": true,
+    "what": "held 14.4 N",
+    "replay": null
+   },
+   "carry_box": {
+    "ok": true,
+    "what": "held 15.2 N",
+    "replay": null
+   },
+   "carry_small": {
+    "ok": true,
+    "what": "held 4.15 N",
+    "replay": null
+   },
+   "hammer": {
+    "ok": true,
+    "what": "held 16.1 N",
+    "replay": null
+   },
+   "screwdriver": {
+    "ok": true,
+    "what": "held 0.601 N m",
+    "replay": null
+   },
+   "small_screw": {
+    "ok": true,
+    "what": "held 0.0335 N m",
+    "replay": null
+   },
+   "pen": {
+    "ok": true,
+    "what": "held 2.87 N",
+    "replay": null
+   },
+   "key": {
+    "why": "no grasp found that closes on the object"
+   },
+   "lid": {
+    "ok": true,
+    "what": "held 0.921 N m",
+    "replay": null
+   },
+   "ball": {
+    "ok": false,
+    "what": "stopped at 13+P (way back): contacts ['1', '2', '3', '4', '5'] (0 of 26 trials)",
+    "replay": null
+   },
+   "turn": {
+    "why": "no turn that the fingers can follow"
+   },
+   "rodtip": {
+    "ok": true,
+    "what": "held 0.0375 N m after the change of grasp (median of 26 trials 0.0375; placed 0.0201)",
+    "replay": null
+   },
+   "disctip": {
+    "ok": true,
+    "what": "held 1.07 N m after the change of grasp (median of 26 trials 1.06; placed 1.16)",
+    "replay": null
+   },
+   "pick_card": {
+    "why": "no approach found"
+   },
+   "pick_coin": {
+    "why": "no approach found"
+   },
+   "coin_lift": {
+    "ok": false,
+    "what": "80 mm coin not lifted: still on the table (0 of 13 trials)",
+    "replay": null
+   },
+   "screw": {
+    "ok": true,
+    "what": "M10 screw inserted (7 of 13 trials)",
+    "replay": null
+   }
+  }
+ }
+}
