@@ -1538,8 +1538,8 @@
   },
   "linker_l30": {
    "name": "LinkerBot Linker Hand L30",
-   "catalogue_id": "H113",
-   "catalogue_anchor": "linker-hand-l30",
+   "catalogue_id": "H086",
+   "catalogue_anchor": "linker-hand-t10-t20-pro-l30-series",
    "model_exact": true,
    "mechanism": {
     "digits": 5,
@@ -2897,7 +2897,7 @@
   "schunk_sdh": {
    "name": "SCHUNK SDH",
    "catalogue_id": "H096",
-   "catalogue_anchor": "sdh",
+   "catalogue_anchor": "schunk-sdh",
    "model_exact": true,
    "mechanism": {
     "digits": 3,
@@ -2994,7 +2994,7 @@
   "schunk_svh": {
    "name": "SCHUNK SVH",
    "catalogue_id": "H097",
-   "catalogue_anchor": "svh",
+   "catalogue_anchor": "schunk-svh",
    "model_exact": true,
    "mechanism": {
     "digits": 5,
