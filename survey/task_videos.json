@@ -1648,22 +1648,22 @@
   "omnihand_pro": {
    "carry_rod": {
     "ok": true,
-    "what": "held 12.3 N",
+    "what": "held 22.1 N",
     "replay": null
    },
    "carry_ball": {
     "ok": true,
-    "what": "held 10.1 N",
+    "what": "held 19.6 N",
     "replay": null
    },
    "carry_tips": {
     "ok": true,
-    "what": "held 13.5 N",
+    "what": "held 16.1 N",
     "replay": null
    },
    "carry_box": {
     "ok": true,
-    "what": "held 9.61 N",
+    "what": "held 10.7 N",
     "replay": null
    },
    "carry_small": {
@@ -1671,63 +1671,67 @@
    },
    "hammer": {
     "ok": true,
-    "what": "held 10.9 N",
+    "what": "held 9.08 N",
     "replay": null
    },
    "screwdriver": {
     "ok": true,
-    "what": "held 0.588 N m",
+    "what": "held 0.335 N m",
     "replay": null
    },
    "small_screw": {
     "ok": true,
-    "what": "held 0.0481 N m",
+    "what": "held 0.0375 N m",
     "replay": null
    },
    "pen": {
-    "ok": true,
-    "what": "held 1.27 N",
-    "replay": null
+    "why": "no grasp found that closes on the object"
    },
    "key": {
     "ok": true,
-    "what": "held 0.087 N m",
+    "what": "held 0.047 N m",
     "replay": null
    },
    "lid": {
     "ok": true,
-    "what": "held 1.35 N m",
+    "what": "held 0.375 N m",
     "replay": null
    },
    "ball": {
-    "why": "no ball sequence found"
+    "ok": false,
+    "what": "stopped at 11 (way out): contacts ['1', '2', '3', '4', '5', 'P'] (0 of 26 trials)",
+    "replay": null
    },
    "turn": {
     "why": "no ball sequence to start from"
    },
    "rodtip": {
-    "ok": false,
-    "what": "state 6 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
+    "ok": true,
+    "what": "held 0.0348 N m after the change of grasp (median of 26 trials 0.0348; placed 0.0348)",
     "replay": null
    },
    "disctip": {
-    "ok": false,
-    "what": "state 12 not reached with every check passed, or the grip did not settle (0 of 26 trials reach it)",
-    "replay": null
+    "why": "no path through the change of grasp"
    },
    "pick_card": {
-    "why": "no approach found"
+    "ok": false,
+    "what": "did not lift the card: dropped (0 of 13 trials)",
+    "replay": null
    },
    "pick_coin": {
-    "why": "no approach found"
+    "ok": false,
+    "what": "did not lift the coin: tipped off the edge (0 of 13 trials)",
+    "replay": null
    },
    "coin_lift": {
-    "why": "no fingertip placement on the rim at any size"
+    "ok": false,
+    "what": "80 mm coin not lifted: still on the table (0 of 13 trials)",
+    "replay": null
    },
    "screw": {
     "ok": true,
     "what": "M5 screw inserted (1 of 13 trials)",
-    "replay": "this replay ends: hand hits the plate"
+    "replay": null
    }
   },
   "orca_hand": {

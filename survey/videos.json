@@ -2187,12 +2187,12 @@
     "why": null
    },
    "5": {
-    "holds": false,
-    "why": "let go while closing"
-   },
-   "10": {
     "holds": true,
     "why": null
+   },
+   "10": {
+    "holds": false,
+    "why": "let go while closing"
    },
    "11": {
     "holds": true,
@@ -2207,8 +2207,8 @@
     "why": null
    },
    "6": {
-    "holds": true,
-    "why": null
+    "holds": false,
+    "why": "slipped"
    },
    "7": {
     "holds": true,
@@ -2220,7 +2220,7 @@
    },
    "9": {
     "holds": false,
-    "why": "slipped"
+    "why": "let go while closing"
    },
    "12": {
     "holds": false,
@@ -2276,11 +2276,11 @@
    },
    "P5": {
     "holds": false,
-    "why": "let go while closing"
+    "why": "slipped"
    },
    "16": {
-    "holds": true,
-    "why": null
+    "holds": false,
+    "why": "slipped"
    },
    "20": {
     "holds": true,
