@@ -1,142 +1,202 @@
 {
  "ability_hand": {
-  "credit": "Ability Hand, MuJoCo render of the open model psyonicinc/ability-hand-api (abh_right_large.xml), MIT License. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/psyonicinc/ability-hand-api"
+  "credit": "Psyonic Ability Hand. Photo cropped from the hardware overview figure of J. Hong et al., \"DEX-PHD: A Dexterous Portable Handheld Device for Multimodal Data Collection\", arXiv:2610.35462, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped.",
+  "credit_url": "https://arxiv.org/abs/2610.35462",
+  "photo": true
  },
  "aero_hand_open": {
-  "credit": "Aero Hand Open, MuJoCo render of the open model google-deepmind/mujoco_menagerie (right_hand.xml), MIT License. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/google-deepmind/mujoco_menagerie"
+  "credit": "Rendering of the simulation model, not a photograph: render by the authors of the public model google-deepmind/mujoco_menagerie, MIT License",
+  "credit_url": "https://github.com/google-deepmind/mujoco_menagerie",
+  "photo": false
+ },
+ "agibot_omnihand": {
+  "credit": "Rendering of the simulation model, not a photograph: render by the authors of the public model AgibotTech/agilink_omnihand_description. The maker states no licence for the model.",
+  "credit_url": "https://github.com/AgibotTech/agilink_omnihand_description",
+  "photo": false
  },
  "allegro_v4": {
   "credit": "Allegro Hand. Photo cropped from Fig. 2 of A. Handa et al., “DeXtreme: Transfer of Agile In-hand Manipulation from Simulation to Reality”, arXiv:2210.13702, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped and resized.",
-  "credit_url": "https://arxiv.org/html/2210.13702v2"
+  "credit_url": "https://arxiv.org/html/2210.13702v2 (arXiv abstract page: https://arxiv.org/abs/2210.13702)",
+  "photo": true
  },
  "allegro_v5_sense": {
   "credit": "Allegro Hand V5 Sense. Image from Wonik Robotics, allegro_hand_ros2_V5_Sense repository, MIT License (Copyright (c) 2026 WonikRobotics_official). Resized.",
-  "credit_url": "https://github.com/Wonikrobotics-git/allegro_hand_ros2_V5_Sense"
+  "credit_url": "https://github.com/Wonikrobotics-git/allegro_hand_ros2_V5_Sense (file src/allegro_hand_sensor_visualizer/asset/Hand.png)",
+  "photo": true
  },
  "barrett_hand": {
-  "credit": "BarrettHand, MuJoCo render of the open model dexsuite/dex-urdf (bhand_model.urdf), MIT License. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/dexsuite/dex-urdf"
+  "credit": "BarrettHand BH8-282. Photo cropped from the experimental setup figure of M. Pliska et al., \"Single-grasp deformable object discrimination\", arXiv:2204.06343, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped.",
+  "credit_url": "https://arxiv.org/abs/2204.06343",
+  "photo": true
  },
  "brainco_revo2": {
-  "credit": "BrainCo Revo 2, MuJoCo render of the open model BrainCoTech/revo2_description (revo2_right_hand.urdf), Apache License 2.0. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/BrainCoTech/revo2_description"
+  "credit": "BrainCo Revo 2 (Touch version). Photo cropped from the cross-object reuse figure of S. He et al., \"Praxis\", arXiv:2609.30735, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped.",
+  "credit_url": "https://arxiv.org/abs/2609.30735",
+  "photo": true
  },
  "dclaw": {
   "credit": "D’Claw. Photo cropped from media/cover.png of the ROBEL repository (https://github.com/google-research/robel), Copyright 2019 The ROBEL Authors, licensed under the Apache License 2.0. Cropped.",
-  "credit_url": "https://github.com/google-research/robel/blob/master/media/cover.png"
+  "credit_url": "https://github.com/google-research/robel/blob/master/media/cover.png (repository: https://github.com/google-research/robel, README section \"Robot Platforms\")",
+  "photo": true
  },
  "dexhand021": {
-  "credit": "DexHand021, MuJoCo render of the open model DexRobot/dexrobot_urdf (dexhand021_right.urdf), Apache License 2.0. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/DexRobot/dexrobot_urdf"
+  "credit": "DexRobot DexHand021. Photo cropped from the hardware setup figure of Z. Yang et al., arXiv:2609.24093, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped.",
+  "credit_url": "https://arxiv.org/abs/2609.24093",
+  "photo": true
  },
  "dlr_hit_ii": {
   "credit": "DLR/HIT Hand II on SpaceJustin. Photo: DLR German Aerospace Center (Flickr), CC BY 2.0, via Wikimedia Commons. Cropped.",
-  "credit_url": "https://commons.wikimedia.org/wiki/File:SpaceJustin_(7499501504)_(2).jpg"
+  "credit_url": "https://commons.wikimedia.org/wiki/File:SpaceJustin_(7499501504)_(2).jpg (original: https://www.flickr.com/photos/dlr_de/7499501504/)",
+  "photo": true
  },
  "faive_hand": {
   "credit": "Faive Hand. Photo cropped from Fig. 1b of Y. Toshimitsu et al., \"Getting the Ball Rolling: Learning a Dexterous Policy for a Biomimetic Tendon-Driven Hand with Rolling Contact Joints\", arXiv:2308.02453, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped and resized.",
-  "credit_url": "https://arxiv.org/abs/2308.02453"
+  "credit_url": "https://arxiv.org/abs/2308.02453 (arXiv source files: https://arxiv.org/e-print/2308.02453v3; HTML version: https://arxiv.org/html/2308.02453v3)",
+  "photo": true
+ },
+ "krysalis": {
+  "credit": "Rendering of the simulation model, not a photograph: render by the authors of the public model Soltanilara/Krysalis_Hand. The maker states no licence for the model.",
+  "credit_url": "https://github.com/Soltanilara/Krysalis_Hand",
+  "photo": false
+ },
+ "leap_v2_adv": {
+  "credit": "Rendering of the simulation model, not a photograph: render by the authors of the public model leap-hand/LEAP_Hand_V2_Adv_API, colors by the authors, Apache License 2.0",
+  "credit_url": "https://github.com/leap-hand/LEAP_Hand_V2_Adv_API",
+  "photo": false
  },
  "linker_l20": {
-  "credit": "Linker Hand L20, MuJoCo render of the open model linker-bot/linkerhand-urdf (linkerhand_l20_right.urdf), Apache License 2.0. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/linker-bot/linkerhand-urdf"
+  "credit": "Linker Hand L20. Frame from the demo video of l20-gesture-sequencer (github.com/monicaffy108-alt/l20-gesture-sequencer), Apache License 2.0. Cropped.",
+  "credit_url": "https://github.com/monicaffy108-alt/l20-gesture-sequencer (commit 46d097964e610a2dc0808608cc3cb9c402c9710f)",
+  "photo": true
  },
  "linker_l30": {
-  "credit": "Linker Hand L30, MuJoCo render of the open model linker-bot/linkerhand-urdf (linkerhand_l30_right.urdf), Apache License 2.0. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/linker-bot/linkerhand-urdf"
+  "credit": "Rendering of the simulation model, not a photograph: render by the authors of the public model linker-bot/linkerhand-urdf, Apache License 2.0",
+  "credit_url": "https://github.com/linker-bot/linkerhand-urdf",
+  "photo": false
  },
  "linker_l6": {
-  "credit": "Linker Hand L6, MuJoCo render of the open model linker-bot/linkerhand-urdf (linkerhand_l6v3.1_right.urdf), Apache License 2.0. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/linker-bot/linkerhand-urdf"
+  "credit": "Linker Hand L6. Photo cropped from D. Fang et al., \"BAT-WAM: Bridging Action and Touch in World-Action Models for Dexterous Hands\", arXiv:2611.10967, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped.",
+  "credit_url": "https://arxiv.org/abs/2611.10967",
+  "photo": true
  },
  "linker_o30": {
-  "credit": "Linker Hand O30, MuJoCo render of the open model linker-bot/linkerhand-urdf (linkerhand_O30i_right-0803.urdf), Apache License 2.0. Rendered for this catalogue; colours simplified to one grey; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/linker-bot/linkerhand-urdf"
+  "credit": "Rendering of the simulation model, not a photograph: render by the authors of the public model linker-bot/linkerhand-urdf, drawn in one gray, Apache License 2.0",
+  "credit_url": "https://github.com/linker-bot/linkerhand-urdf",
+  "photo": false
  },
  "linker_o6": {
-  "credit": "Linker Hand O6, MuJoCo render of the open model linker-bot/linkerhand-urdf (linkerhand_o6_right.urdf), Apache License 2.0. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/linker-bot/linkerhand-urdf"
+  "credit": "Rendering of the simulation model, not a photograph: render by the authors of the public model linker-bot/linkerhand-urdf, Apache License 2.0",
+  "credit_url": "https://github.com/linker-bot/linkerhand-urdf",
+  "photo": false
+ },
+ "omnihand_pro": {
+  "credit": "Rendering of the simulation model, not a photograph: render by the authors of the public model AgibotTech/agilink_omnihand_pro_description. The maker states no licence for the model.",
+  "credit_url": "https://github.com/AgibotTech/agilink_omnihand_pro_description",
+  "photo": false
  },
  "orca_hand": {
   "credit": "ORCA Hand. Photo cropped from Fig. 2 (panel E) of C. C. Christoph et al., \"ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning\", arXiv:2504.04259, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped and resized.",
-  "credit_url": "https://arxiv.org/html/2504.04259v2"
+  "credit_url": "https://arxiv.org/html/2504.04259v2 (arXiv abstract page: https://arxiv.org/abs/2504.04259)",
+  "photo": true
  },
  "paxini_dexh13": {
   "credit": "PaXini DexH13. Photo cropped from Fig. 2 of Y. Zhao et al., \"TacCompress: A Benchmark for Multi-Point Tactile Data Compression in Dexterous Hand\", arXiv:2505.16289, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped and resized.",
-  "credit_url": "https://arxiv.org/abs/2505.16289"
+  "credit_url": "https://arxiv.org/abs/2505.16289 (arXiv source files: https://arxiv.org/e-print/2505.16289v2; HTML version: https://arxiv.org/html/2505.16289v2)",
+  "photo": true
  },
  "pisa_iit_softhand": {
-  "credit": "Pisa/IIT SoftHand, MuJoCo render of the open model robotlearn/pyrobolearn (right_hand.urdf), Apache License 2.0. Rendered for this catalogue; colours simplified to one grey; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/robotlearn/pyrobolearn"
+  "credit": "Pisa/IIT SoftHand. Photo cropped from Fig. 3 of A. Brygo et al., \"Synergy-Based Bilateral Port\", Front. Bioeng. Biotechnol. 5:19 (2017), doi:10.3389/fbioe.2017.00019, CC BY. Cropped.",
+  "credit_url": "https://doi.org/10.3389/fbioe.2017.00019",
+  "photo": true
+ },
+ "rapid_hand": {
+  "credit": "RAPID Hand. Photo cropped from Fig. 1 of Z. Wan et al., \"RAPID Hand\", NeurIPS 2025, https://openreview.net/forum?id=T1gVXvbkB1, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped and resized.",
+  "credit_url": "https://openreview.net/forum?id=T1gVXvbkB1 (NeurIPS 2025 poster); proceedings page https://papers.nips.cc/paper_files/paper/2025/hash/8bead340bb510de5c8356f60ca039efc-Abstract-Conference.html",
+  "photo": true
  },
  "rh56": {
   "credit": "Inspire RH56 hand (model not named in the source). Photo cropped from Fig. 4 of J. Zheng, B. Zhang, W. Fan, Y. Liu, \"Edge-Native Temporal--Graph Dual-Expert Inference for Dexterous Grasp Classification\", arXiv:2610.14926, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped.",
-  "credit_url": "https://arxiv.org/html/2610.14926v1"
+  "credit_url": "https://arxiv.org/html/2610.14926v1 (arXiv abstract page: https://arxiv.org/abs/2610.14926)",
+  "photo": true
  },
  "robotiq_3f": {
-  "credit": "3-Finger Adaptive Robot Gripper, MuJoCo render of the open model ros-industrial/robotiq (robotiq-3f-gripper_articulated.urdf), BSD License. Rendered for this catalogue; colours simplified to one grey; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/ros-industrial/robotiq"
+  "credit": "Robotiq 3-Finger Adaptive Gripper. Photo cropped from Fig. 10(b) of A. Al Ali, B. Beigomi and Z. H. Zhu, Aerospace 2024, 11(11), 877, doi:10.3390/aerospace11110877, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped.",
+  "credit_url": "https://www.mdpi.com/2226-4310/11/11/877 (doi:10.3390/aerospace11110877)",
+  "photo": true
  },
  "robotis_hx5": {
-  "credit": "HX Friends, MuJoCo render of the open model ROBOTIS-GIT/robotis_hand (hx5_d20_right.xml), Apache License 2.0. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/ROBOTIS-GIT/robotis_hand"
+  "credit": "ROBOTIS HX5-D20. Photo from the ROBOTIS AI Worker documentation (github.com/ROBOTIS-GIT/ai_worker_website), Apache License 2.0. Cropped and resized.",
+  "credit_url": "https://github.com/ROBOTIS-GIT/ai_worker_website (commit 63163fb3cdc29817d1dff0e98c66937d2ba2236b)",
+  "photo": true
  },
  "ruka": {
   "credit": "RUKA. Photo cropped from Table 1 of X. L. Liu et al., \"Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning\", arXiv:2603.26660, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped and resized.",
-  "credit_url": "https://arxiv.org/abs/2603.26660"
+  "credit_url": "https://arxiv.org/abs/2603.26660 (arXiv source files: https://arxiv.org/e-print/2603.26660v2; HTML version: https://arxiv.org/html/2603.26660v2)",
+  "photo": true
  },
  "ruka_v2": {
   "credit": "Ruka-v2. Photo cropped from Fig. 1 of X. L. Liu et al., \"Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning\", arXiv:2603.26660, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped and resized.",
-  "credit_url": "https://arxiv.org/abs/2603.26660"
+  "credit_url": "https://arxiv.org/abs/2603.26660 (arXiv source files: https://arxiv.org/e-print/2603.26660v2; HTML version: https://arxiv.org/html/2603.26660v2)",
+  "photo": true
  },
  "schunk_sdh": {
   "credit": "SDH. Photo cropped from Fig. 15 (panel a) of A. Montaño and R. Suárez, \"Manipulation of Unknown Objects to Improve the Grasp Quality Using Tactile Information\", Sensors 18(5):1412, 2018, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped and resized.",
-  "credit_url": "https://www.mdpi.com/1424-8220/18/5/1412/htm"
+  "credit_url": "https://www.mdpi.com/1424-8220/18/5/1412/htm (DOI https://doi.org/10.3390/s18051412)",
+  "photo": true
  },
  "schunk_svh": {
   "credit": "SCHUNK SVH hand. Photo “Robotic Hand at Hannover Messe 2016” by NearEMPTiness, Wikimedia Commons, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Resized.",
-  "credit_url": "https://commons.wikimedia.org/wiki/File:Robotic_Hand_at_Hannover_Messe_2016.JPG"
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Robotic_Hand_at_Hannover_Messe_2016.JPG",
+  "photo": true
  },
  "seed_rh8d": {
   "credit": "RH8D. Photo cropped from Fig. 1 of W. Zai El Amri and N. Navarro-Guerrero, \"Vibro-Sense: Robust Vibration-based Impulse Response Localization and Trajectory Tracking for Robotic Hands\", arXiv:2601.20555, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Cropped and resized.",
-  "credit_url": "https://arxiv.org/abs/2601.20555"
+  "credit_url": "https://arxiv.org/abs/2601.20555 (HTML: https://arxiv.org/html/2601.20555v3)",
+  "photo": true
  },
  "shadow_dexee": {
   "credit": "DEX-EE. Photo cropped from the e-print source of Fig. 2 of M. Bauza et al., \"DemoStart: Demonstration-led auto-curriculum applied to sim-to-real with multi-fingered robots\", arXiv:2409.06613, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped and resized.",
-  "credit_url": "https://arxiv.org/abs/2409.06613"
+  "credit_url": "https://arxiv.org/abs/2409.06613 (HTML: https://arxiv.org/html/2409.06613v2)",
+  "photo": true
  },
  "shadow_hand": {
   "credit": "Shadow Dexterous Hand. Photo cropped from Fig. 11 (panel C) of K. Ganguly et al., \"GradTac: Spatio-Temporal Gradient Based Tactile Sensing\", arXiv:2203.07290, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped and resized.",
-  "credit_url": "https://arxiv.org/abs/2203.07290"
+  "credit_url": "https://arxiv.org/abs/2203.07290 (HTML: https://arxiv.org/html/2203.07290)",
+  "photo": true
  },
  "sharpa_wave": {
   "credit": "Sharpa Wave. Photo cropped from Fig. 1 of J. Lee et al., \"ADEPT: Accelerating Dexterity via Pre-Training and Post-Training using Reinforcement Learning\", arXiv:2608.19182, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped and resized.",
-  "credit_url": "https://arxiv.org/abs/2608.19182"
+  "credit_url": "https://arxiv.org/abs/2608.19182 (HTML: https://arxiv.org/html/2608.19182)",
+  "photo": true
  },
  "tesollo_dg5f": {
-  "credit": "DG-5F-M, MuJoCo render of the open model tesollodelto/tesollo_model (dg5f_right.xml), BSD License. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/tesollodelto/tesollo_model"
+  "credit": "Tesollo DG-5F. Photo cropped from A. Xie, H. Qi and D. Sadigh, \"HandelBot: Real-World Piano Playing via Fast Adaptation of Dexterous Robot Policies\", arXiv:2603.12243, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Rotated, cropped and resized.",
+  "credit_url": "https://arxiv.org/abs/2603.12243",
+  "photo": true
  },
  "unitree_dex3_1": {
-  "credit": "Unitree Dex3-1, MuJoCo render of the open model unitreerobotics/unitree_ros (dex3_1_r.urdf), BSD License. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/unitreerobotics/unitree_ros"
+  "credit": "Unitree Dex3-1. Photo from Unitree Robotics xr_teleoperate (github.com/unitreerobotics/xr_teleoperate), Apache License 2.0. Cropped and resized.",
+  "credit_url": "https://github.com/unitreerobotics/xr_teleoperate (commit 7e5026e4732cf166bcd1210d7958a75575d5fc95), Device.md",
+  "photo": true
  },
  "unitree_dex5_1": {
-  "credit": "Unitree Dex5-1 / Dex5-1P, MuJoCo render of the open model unitreerobotics/unitree_ros (Dex5-URDF-R.urdf), BSD License. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/unitreerobotics/unitree_ros"
+  "credit": "Rendering of the simulation model, not a photograph: render by the authors of the public model unitreerobotics/unitree_ros, BSD License",
+  "credit_url": "https://github.com/unitreerobotics/unitree_ros",
+  "photo": false
  },
  "unitree_dex5_s": {
-  "credit": "Unitree Dex5-S, MuJoCo render of the open model unitreerobotics/unitree_ros (dex5s.urdf), BSD License. Rendered for this catalogue; shows the simulation model, not a photograph of the hand.",
-  "credit_url": "https://github.com/unitreerobotics/unitree_ros"
+  "credit": "Rendering of the simulation model, not a photograph: render by the authors of the public model unitreerobotics/unitree_ros, BSD License",
+  "credit_url": "https://github.com/unitreerobotics/unitree_ros",
+  "photo": false
  },
  "wuji_hand": {
   "credit": "WUJI Hand. Photo from Wuji Technology, wuji-mjlab repository (github.com/wuji-technology/wuji-mjlab), Apache License 2.0.",
-  "credit_url": "https://github.com/wuji-technology/wuji-mjlab/blob/main/docs/external/en/hardware.mdx"
+  "credit_url": "https://github.com/wuji-technology/wuji-mjlab/blob/main/docs/external/en/hardware.mdx (repository: https://github.com/wuji-technology/wuji-mjlab)",
+  "photo": true
  },
  "xhand1": {
   "credit": "XHAND1 (Robotera). Photo cropped from Fig. 5 of Z. Liu et al., \"AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control\", arXiv:2612.20951, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped.",
-  "credit_url": "https://arxiv.org/html/2612.20951v1"
+  "credit_url": "https://arxiv.org/html/2612.20951v1 (arXiv abstract page: https://arxiv.org/abs/2612.20951)",
+  "photo": true
  }
 }
